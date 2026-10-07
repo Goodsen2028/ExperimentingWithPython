@@ -44,7 +44,7 @@ if matched_choice == "OP1":
     print("""You decided to check out the factory. 
 But you might want to do somethin about the cyborgs first, just to be safe.
 
-Perhaps you could earn enough time to get through by incapacittating the biggest one.""")
+Perhaps you could earn enough time to get through by incapacittating the biggest one?""")
 
 elif matched_choice == "OP2":
     print(""""Do we really have to crawl into a place like that?"
